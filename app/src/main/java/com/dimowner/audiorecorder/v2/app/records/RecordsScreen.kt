@@ -91,7 +91,7 @@ import timber.log.Timber
 internal fun RecordsScreen(
     onPopBackStack: () -> Unit,
     showRecordInfoScreen: (String) -> Unit,
-
+    showDeletedRecordsScreen: () -> Unit,
     showLostRecordsScreen: (List<Record>) -> Unit,
     uiState: RecordsScreenState,
     event: RecordsScreenEvent?,
@@ -325,6 +325,39 @@ internal fun RecordsScreen(
                             item(key = "trash_button") {
                                 Surface(
                                     modifier = Modifier.fillMaxWidth(),
+                                    onClick = { showDeletedRecordsScreen() },
+                                ) {
+                                    Column {
+                                        HorizontalDivider(
+                                            color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.3f),
+                                        )
+                                        Row(
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .padding(horizontal = 16.dp, vertical = 14.dp),
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.spacedBy(16.dp),
+                                        ) {
+                                            Icon(
+                                                painter = painterResource(id = R.drawable.ic_delete),
+                                                contentDescription = null,
+                                                modifier = Modifier.size(24.dp),
+                                                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            )
+                                            Text(
+                                                text = stringResource(R.string.trash),
+                                                style = MaterialTheme.typography.bodyLarge,
+                                                color = MaterialTheme.colorScheme.onSurface,
+                                                modifier = Modifier.weight(1f),
+                                                fontSize = 18.sp,
+                                            )
+                                        }
+                                        HorizontalDivider(
+                                            color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.3f),
+                                        )
+                                    }
+                                }
+                            }
                         }
                         uiState.recordsMap.forEach { (date, recordsOnDate) ->
                             //Sticky date header
@@ -621,7 +654,7 @@ internal fun RecordsScreen(
 @Preview(showBackground = true)
 @Composable
 fun RecordsScreenPreview() {
-    RecordsScreen({}, {}, {},
+    RecordsScreen({}, {}, {}, {},
         RecordsScreenState(
             recordsMap = mapOf(
                 Pair("Today", listOf(
