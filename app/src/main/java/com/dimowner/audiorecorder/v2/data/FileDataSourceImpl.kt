@@ -36,23 +36,34 @@ import javax.inject.Singleton
 
 @Singleton
 class FileDataSourceImpl @Inject internal constructor(
-    @ApplicationContext context: Context
+    @ApplicationContext private val context: Context,
+    private val prefs: PrefsV2,
 ): FileDataSource {
 
-    private val recordDirectory: File? by lazy {
-        getPrivateMusicStorageDir(context, AppConstants.RECORDS_DIR)
+    private fun resolveRecordDirectory(): File? {
+        val customPath = prefs.getRecordsDirPath()
+        if (customPath.isNotBlank()) {
+            val custom = File(customPath)
+            val ready = custom.exists() || custom.mkdirs()
+            if (ready && custom.isDirectory && custom.canWrite()) {
+                return custom
+            }
+            Timber.w("Custom records dir not usable: %s. Falling back to private dir.", customPath)
+        }
+        return getPrivateMusicStorageDir(context, AppConstants.RECORDS_DIR)
     }
 
     override fun getRecordingDir(): File? {
-        return recordDirectory
+        return resolveRecordDirectory()
     }
 
     override fun createRecordFile(fileName: String): File {
-        val recordFile = recordDirectory?.let {
+        val dir = resolveRecordDirectory()
+        val recordFile = dir?.let {
             try {
                 createFile(it, fileName)
             } catch (e: IOException) {
-                Timber.e(e, "Failed to create record file with name: $fileName in directory: ${it.absolutePath}")
+                Timber.e(e, "Failed to create record file with name: %s in directory: %s", fileName, it.absolutePath)
                 throw CantCreateFileException()
             }
         }
@@ -80,7 +91,7 @@ class FileDataSourceImpl @Inject internal constructor(
 
     @SuppressLint("UsableSpace")
     override fun getAvailableSpace(): Long {
-        return recordDirectory?.usableSpace ?: 0
+        return resolveRecordDirectory()?.usableSpace ?: 0
     }
 
     override fun requestSystemMoreMemory(context: Context, file: File, requiredSpace: Long) {
