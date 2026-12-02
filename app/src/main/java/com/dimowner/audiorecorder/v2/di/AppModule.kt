@@ -1,8 +1,7 @@
 package com.dimowner.audiorecorder.v2.di
 
 import android.content.Context
-import androidx.media3.common.util.UnstableApi
-import com.dimowner.audiorecorder.audio.player.ExoAudioPlayer
+import com.dimowner.audiorecorder.audio.player.AudioPlayerNew
 import com.dimowner.audiorecorder.audio.player.PlayerContractNew
 import com.dimowner.audiorecorder.v2.analytics.AnalyticsTracker
 import com.dimowner.audiorecorder.v2.di.qualifiers.IoDispatcher
@@ -34,14 +33,13 @@ class AppModule {
         return Dispatchers.Main
     }
 
-    @UnstableApi
     @Singleton
     @Provides
     fun providePlayerContractNew(
         @ApplicationContext context: Context,
         analyticsTracker: AnalyticsTracker,
     ): PlayerContractNew.Player {
-        return ExoAudioPlayer(context, analyticsTracker)
+        return AudioPlayerNew()
     }
 
     /**
