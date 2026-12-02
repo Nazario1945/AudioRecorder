@@ -149,7 +149,7 @@ internal class SettingsViewModel @Inject constructor(
             appVersion = context.getString(R.string.version, AndroidUtils.getAppVersion(context)),
             maxRecordingDurationMinutes = prefs.maxRecordingDurationMills / 60000,
             recordAuthorName = prefs.recordAuthorName,
-            recordsDirPath = com.dimowner.audiorecorder.ARApplication.getInjector().providePrefs().getRecordsDirPath(),
+            recordsDirPath = prefs.getRecordsDirPath(),
             isLegacyAppUser = prefs.isLegacyAppUser,
             selectedAudioSource = prefs.settingAudioSource,
             audioSourceOptions = supportedAudioSources(),
@@ -158,7 +158,7 @@ internal class SettingsViewModel @Inject constructor(
 
     fun setRecordsDirPath(path: String) {
         val trimmed = path.trim()
-        com.dimowner.audiorecorder.ARApplication.getInjector().providePrefs().setRecordsDirPath(trimmed)
+        prefs.setRecordsDirPath(trimmed)
         _state.value = _state.value.copy(recordsDirPath = trimmed)
     }
 

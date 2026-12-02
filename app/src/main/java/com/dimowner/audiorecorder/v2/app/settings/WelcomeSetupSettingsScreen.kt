@@ -281,6 +281,7 @@ fun RecordingFormat.toFormatInfo(): String {
 @Composable
 fun WelcomeSetupSettingsScreenPreview() {
     WelcomeSetupSettingsScreen({}, {}, {}, uiState = SettingsState(
+        recordsDirPath = "",
         isDynamicColors = true,
         isAppV2 = false,
         isDarkTheme = false,
