@@ -342,9 +342,20 @@ class PrefsV2Impl @Inject internal constructor(@ApplicationContext context: Cont
         }
     }
 
+    override fun getRecordsDirPath(): String =
+        sharedPreferences.getString(PREF_KEY_RECORDS_DIR_PATH, "") ?: ""
+
+    override fun setRecordsDirPath(path: String) {
+        sharedPreferences.edit {
+            putString(PREF_KEY_RECORDS_DIR_PATH, path)
+        }
+    }
+
     companion object {
         private const val PREF_KEY_ASK_TO_RENAME_AFTER_RECORDING_STOPPED =
             "ask_to_rename_after_recording_stopped"
+
+        private const val PREF_KEY_RECORDS_DIR_PATH = "records_dir_path"
         private const val PREF_KEY_RECORDED_RECORD_ID = "recorded_record_id"
         private const val PREF_KEY_RECORDED_RECORD_PART_COUNTER = "recorded_record_part_counter"
         private const val PREF_KEY_RECORDED_RECORD_BASE_NAME = "recorded_record_base_name"

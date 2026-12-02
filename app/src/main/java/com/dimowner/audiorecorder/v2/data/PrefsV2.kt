@@ -88,4 +88,7 @@ interface PrefsV2 {
     fun resetRecordingSettings()
 
     fun fullPreferenceReset()
+
+    fun getRecordsDirPath(): String
+    fun setRecordsDirPath(path: String)
 }
