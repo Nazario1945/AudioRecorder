@@ -166,9 +166,10 @@ public class FileRepositoryImpl implements FileRepository {
 
 	@Override
 	public String markAsTrashRecord(String path) {
-		String trashLocation = FileUtil.addExtension(path, AppConstants.TRASH_MARK_EXTENSION);
-		if (FileUtil.renameFile(new File(path), new File(trashLocation))) {
-			return trashLocation;
+		// PAPELERA DESACTIVADA: Borrar permanentemente en lugar de mover
+		File file = new File(path);
+		if (FileUtil.deleteFile(file)) {
+			return path;
 		}
 		return null;
 	}

@@ -36,6 +36,7 @@ import com.dimowner.audiorecorder.v2.app.removeOutdatedTrashRecords
 import com.dimowner.audiorecorder.v2.audio.AudioRecorderDelegate
 import com.dimowner.audiorecorder.v2.analytics.AnalyticsTracker
 import com.dimowner.audiorecorder.v2.data.FileDataSource
+import com.dimowner.audiorecorder.data.FileRepository
 import com.dimowner.audiorecorder.v2.data.PrefsV2
 import com.dimowner.audiorecorder.v2.data.RecordsDataSource
 import com.dimowner.audiorecorder.v2.data.model.AudioSource
@@ -59,6 +60,7 @@ import javax.inject.Inject
 @HiltViewModel
 internal class SettingsViewModel @Inject constructor(
     private val prefs: PrefsV2,
+    private val fileRepository: com.dimowner.audiorecorder.data.FileRepository,
     private val recordsDataSource: RecordsDataSource,
     private val fileDataSource: FileDataSource,
     private val audioPlayer: PlayerContractNew.Player,
@@ -159,6 +161,7 @@ internal class SettingsViewModel @Inject constructor(
     fun setRecordsDirPath(path: String) {
         val trimmed = path.trim()
         prefs.setRecordsDirPath(trimmed)
+        fileRepository.updateRecordingDir(context, prefs)
         _state.value = _state.value.copy(recordsDirPath = trimmed)
     }
 
@@ -187,7 +190,7 @@ internal class SettingsViewModel @Inject constructor(
                     audioSourceOptions = supportedAudioSources(),
                 )
             }
-            recordsDataSource.removeOutdatedTrashRecords()
+            // Papelera desactivada - no limpiar registros antiguos
         }
     }
 
