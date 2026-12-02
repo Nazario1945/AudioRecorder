@@ -31,11 +31,12 @@ android {
     }
 
     signingConfigs {
-        create("dev") {
-            storeFile = file("key/debug/debug.keystore")
-            storePassword = "android"
-            keyAlias = "androiddebugkey"
-            keyPassword = "android"
+        create("release") {
+            val ksPath = System.getenv("KEYSTORE_PATH")
+            storeFile = if (ksPath != null) file(ksPath) else null
+            storePassword = System.getenv("KEYSTORE_PASSWORD")
+            keyAlias = System.getenv("KEY_ALIAS")
+            keyPassword = System.getenv("KEY_PASSWORD")
         }
     }
 
@@ -47,9 +48,9 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-//			firebaseCrashlytics {
-//				mappingFileUploadEnabled true
-//			}
+//                      firebaseCrashlytics {
+//                              mappingFileUploadEnabled true
+//                      }
         }
         getByName("debug") {
             isMinifyEnabled = false
@@ -63,11 +64,11 @@ android {
         create("debugConfig") {
             dimension = "default"
             applicationId = "com.dimowner.audiorecorder.debug"
-            signingConfig = signingConfigs.getByName("dev")
+            signingConfig = signingConfigs.getByName("release")
         }
         create("releaseConfig") {
             dimension = "default"
-            signingConfig = signingConfigs.getByName("dev")
+            signingConfig = signingConfigs.getByName("release")
             applicationId = "com.dimowner.audiorecorder"
         }
     }
