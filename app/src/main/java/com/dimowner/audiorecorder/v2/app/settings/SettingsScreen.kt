@@ -474,7 +474,7 @@ fun formatDurationDisplay(hours: Int, minutes: Int): String {
 @Preview
 @Composable
 fun SettingsScreenPreview() {
-    SettingsScreen({}, {}, {}, uiState = SettingsState(
+    SettingsScreen({}, {}, uiState = SettingsState(
         isDynamicColors = true,
         isDarkTheme = false,
         isAppV2 = false,

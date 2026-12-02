@@ -654,7 +654,7 @@ internal fun RecordsScreen(
 @Preview(showBackground = true)
 @Composable
 fun RecordsScreenPreview() {
-    RecordsScreen({}, {}, {}, {},
+    RecordsScreen({}, {}, {},
         RecordsScreenState(
             recordsMap = mapOf(
                 Pair("Today", listOf(
