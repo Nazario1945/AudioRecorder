@@ -25,10 +25,6 @@
 
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Enregistrement \'%1$s\' supprimé définitivement</string>
-	<string name="msg_recording_moved_to_trash">Enregistrement \'%1$s\' déplacé dans la corbeille</string>
-	<string name="msg_few_recordings_moved_to_trash">%1$d sur %2$d enregistrements déplacés dans la corbeille</string>
-	<string name="msg_move_to_trash_failed">Échec du déplacement de l\'enregistrement dans la corbeille</string>
-	<string name="msg_multiple_move_to_trash_failed">Échec du déplacement des enregistrements dans la corbeille.</string>
 	<string name="msg_recording_canceled">L\'enregistrement annulé a été déplacé dans la corbeille</string>
 	<string name="msg_recording_restored">Enregistrement \'%1$s\' restauré</string>
 	<string name="msg_record_renamed">Enregistrement renommé en \'%1$s\'</string>
@@ -58,12 +54,10 @@
 	<string name="total_record_count">Nombre d\'enregistrements total : %d</string>
 	<string name="available_space">Place disponible : %s</string>
     <string name="delete_all2">Tout supprimer</string>
-    <string name="delete_all3">Vider la corbeille</string>
 	<string name="records_were_removed">Un ou plusieurs enregistrements n\'ont pas été trouvés dans le dossier des enregistrements. Ils ont potentiellement été déplacés ou supprimés.</string>
 	<string name="title_file_is_not_available">Le fichier d\'enregistrement n\'est pas accessible !</string>
 	<string name="details_file_is_not_available">Malheureusement, l\'application n\'a plus accès au stockage public d\'Android.\nVous pouvez retrouver le fichier d\'enregistrement dans votre smartphone à cet endroit :\n%s</string>
 	<string name="warning">Attention !</string>
-    <string name="move_record_to_trash">Déplacer %s dans la corbeille ?</string>
 	<string name="delete_record">Supprimer l\'enregistrement %s ?</string>
 	<string name="delete_record_forever">Supprimer l\'enregistrement %s définitivement ?</string>
 	<plurals name="delete_selected_records">
@@ -144,8 +138,6 @@
 	<string name="downloading_cancel">Copie annulée</string>
 	<string name="share">Partager</string>
 	<string name="ask_to_rename">Afficher un dialogue pour renommer l\'enregistrement après qu\'il soit terminé</string>
-	<string name="record_moved_into_trash">L\'enregistrement a été déplacé dans la corbeille</string>
-	<string name="selected_records_moved_into_trash">Les enregistrements sélectionnés ont été déplacés dans la corbeille</string>
 	<string name="all_records_deleted_successfully">Tous les enregistrements ont bien été supprimés</string>
 	<string name="record_deleted_successfully">L\'enregistrement a bien été supprimé</string>
 	<string name="record_restored_successfully">L\'enregistrement a bien été récupéré</string>
@@ -184,14 +176,11 @@
 	<string name="private_dir_warning">Les enregistrements seront stockés dans le dossier privé de l\'application qui n\'est pas accessible par d\'autres applications</string>
 	<string name="public_dir_warning">Les enregistrements seront stockés dans un dossier accessible aux autres applications</string>
 	<string name="lost_records">Enregistrements perdus</string>
-	<string name="trash">Corbeille</string>
-	<string name="trash_info">Les enregistrements dans la corbeille sont définitivement supprimés après 60 jours.</string>
 	<string name="file_browser">Explorateur de fichiers</string>
 	<string name="private_dir">Dossier privé</string>
 	<string name="public_dir">Dossier public</string>
 	<string name="found_in_the_app">Trouvé dans l\'application</string>
 	<string name="not_found_in_the_app">Introuvable dans l\'application</string>
-	<string name="in_trash">Dans la corbeille</string>
 
     <string name="recording_settings">Paramètres des enregistrements</string>
 

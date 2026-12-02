@@ -31,15 +31,11 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Nagranie \'%1$s\' zostało trwale usunięte</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">Nagranie \'%1$s\' zostało przeniesione do kosza</string>
 	<!-- Confirmation for sending to trash multiple records.
 		Param #1: How many items actually moved.
 	 	Param #2: Expected item count to be moved. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d z %2$d nagrań zostało przeniesionych do kosza</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">Nie udało się przenieść nagrania do kosza</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">Nie udało się przenieść nagrań do kosza.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">Anulowane nagranie zostało przeniesione do kosza</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -82,12 +78,10 @@
 	<string name="total_record_count">Łączna liczba nagrań: %d</string>
 	<string name="available_space">Dostępne miejsce: %s</string>
     <string name="delete_all2">Usuń wszystkie</string>
-    <string name="delete_all3">Opróżnij kosz</string>
 	<string name="records_were_removed">Niektóre pliki nagrań nie zostały znalezione w katalogu nagrań. Możliwe, że zostały usunięte lub przeniesione.</string>
 	<string name="title_file_is_not_available">Brak dostępu do pliku nagrania!</string>
 	<string name="details_file_is_not_available">Niestety aplikacja nie ma już dostępu do publicznej pamięci masowej systemu Android.\nPlik nagrania można znaleźć na smartfonie w tej lokalizacji:\n%s</string>
 	<string name="warning">Uwaga!</string>
-    <string name="move_record_to_trash">Przenieść %s do kosza?</string>
     <string name="delete_record">Usunąć nagranie %s?</string>
     <string name="delete_record_forever">Usunąć nagranie %s na zawsze?</string>
 	<plurals name="delete_selected_records">
@@ -182,8 +176,6 @@
 	<string name="downloading_cancel">Kopiowanie anulowane</string>
 	<string name="share">Udostępnij</string>
 	<string name="ask_to_rename">Pokaż okno zmiany nazwy po zakończeniu nagrania</string>
-	<string name="record_moved_into_trash">Nagranie zostało przeniesione do kosza</string>
-	<string name="selected_records_moved_into_trash">Wybrane nagrania zostały przeniesione do kosza</string>
 	<string name="all_records_deleted_successfully">Wszystkie nagrania zostały pomyślnie usunięte</string>
 	<string name="record_deleted_successfully">Nagranie zostało pomyślnie usunięte</string>
 	<string name="record_restored_successfully">Nagranie zostało pomyślnie przywrócone</string>
@@ -222,14 +214,11 @@
 	<string name="private_dir_warning">Nagrania będą przechowywane w prywatnym katalogu aplikacji, który nie jest widoczny dla innych aplikacji</string>
 	<string name="public_dir_warning">Nagrania będą przechowywane we wspólnym katalogu na urządzeniu, który jest widoczny dla innych aplikacji</string>
 	<string name="lost_records">Zagubione nagrania</string>
-	<string name="trash">Kosz</string>
-	<string name="trash_info">Nagrania w koszu są trwale usuwane po 60 dniach.</string>
 	<string name="file_browser">Przeglądarka plików</string>
 	<string name="private_dir">Katalog prywatny</string>
 	<string name="public_dir">Katalog publiczny</string>
 	<string name="found_in_the_app">Znalezione w aplikacji</string>
 	<string name="not_found_in_the_app">Nie znalezione w aplikacji</string>
-	<string name="in_trash">W koszu</string>
 
     <string name="recording_settings">Ustawienia nagrywania</string>
 

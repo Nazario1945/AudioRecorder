@@ -27,15 +27,11 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">録音\'%1$s\'を完全に削除しました</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">録音\'%1$s\'をゴミ箱に移動しました</string>
 	<!-- Confirmation for sending to trash multiple records.
 		Param #1: How many items actually moved.
 	 	Param #2: Expected item count to be moved. -->
-	<string name="msg_few_recordings_moved_to_trash">%2$d件中%1$d件の録音をゴミ箱に移動しました</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">録音をゴミ箱に移動できませんでした</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">録音をゴミ箱に移動できませんでした。</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">キャンセルされた録音をゴミ箱に移動しました</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -78,12 +74,10 @@
 	<string name="total_record_count">録音の合計数：%d</string>
 	<string name="available_space">利用可能な空き容量：%s</string>
     <string name="delete_all2">すべて削除</string>
-	<string name="delete_all3">ゴミ箱を空にする</string>
 	<string name="records_were_removed">録音ディレクトリ内で見つからないファイルがあります。削除または移動された可能性があります。</string>
 	<string name="title_file_is_not_available">録音ファイルにアクセスできません！</string>
 	<string name="details_file_is_not_available">申し訳ありませんが、アプリはAndroidの公開ストレージにアクセスできなくなりました。\n録音ファイルはスマートフォンの次の場所にあります：\n%s</string>
 	<string name="warning">警告！</string>
-    <string name="move_record_to_trash">%sをゴミ箱に移動しますか？</string>
     <string name="delete_record">録音%sを削除しますか？</string>
     <string name="delete_record_forever">録音%sを完全に削除しますか？</string>
 	<plurals name="delete_selected_records">
@@ -164,8 +158,6 @@
 	<string name="downloading_cancel">コピーをキャンセルしました</string>
 	<string name="share">共有</string>
 	<string name="ask_to_rename">録音完了後に名前変更ダイアログを表示する</string>
-	<string name="record_moved_into_trash">録音をゴミ箱に移動しました</string>
-	<string name="selected_records_moved_into_trash">選択した録音をゴミ箱に移動しました</string>
 	<string name="all_records_deleted_successfully">すべての録音を正常に削除しました</string>
 	<string name="record_deleted_successfully">録音を正常に削除しました</string>
 	<string name="record_restored_successfully">録音を正常に復元しました</string>
@@ -204,14 +196,11 @@
 	<string name="private_dir_warning">録音はアプリのプライベートディレクトリに保存されるため、他のアプリからは見えません</string>
 	<string name="public_dir_warning">録音はデバイスの共有ディレクトリに保存されるため、他のアプリからも見えます</string>
 	<string name="lost_records">見つからない録音</string>
-	<string name="trash">ゴミ箱</string>
-	<string name="trash_info">ゴミ箱内の録音は60日後に完全に削除されます。</string>
 	<string name="file_browser">ファイルブラウザ</string>
 	<string name="private_dir">プライベートディレクトリ</string>
 	<string name="public_dir">公開ディレクトリ</string>
 	<string name="found_in_the_app">アプリ内で見つかりました</string>
 	<string name="not_found_in_the_app">アプリ内で見つかりません</string>
-	<string name="in_trash">ゴミ箱内</string>
 
     <string name="recording_settings">録音設定</string>
 

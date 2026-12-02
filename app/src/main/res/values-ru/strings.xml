@@ -28,10 +28,6 @@
 	</plurals>
 
 	<string name="msg_recording_permanently_deleted">Запись \'%1$s\' удалена навсегда</string>
-	<string name="msg_recording_moved_to_trash">Запись \'%1$s\' перемещена в корзину</string>
-	<string name="msg_few_recordings_moved_to_trash">%1$d из %2$d записей перемещено в корзину</string>
-	<string name="msg_move_to_trash_failed">Не удалось переместить запись в корзину</string>
-	<string name="msg_multiple_move_to_trash_failed">Не удалось переместить записи в корзину.</string>
 	<string name="msg_recording_canceled">Отменённая запись перемещена в корзину</string>
 	<string name="msg_recording_restored">Запись \'%1$s\' восстановлена</string>
 	<string name="msg_record_renamed">Запись переименована в \'%1$s\'</string>
@@ -61,12 +57,10 @@
 	<string name="total_record_count">Суммарное количество записей: %d</string>
 	<string name="available_space">Доступное место: %s</string>
     <string name="delete_all2">Удалить все</string>
-    <string name="delete_all3">Очистить корзину</string>
 	<string name="records_were_removed">Некоторые записи не были найдены в папке с записями. Возможно они были удалены или перемещены.</string>
 	<string name="title_file_is_not_available">Нет доступа к файлу записи!</string>
 	<string name="details_file_is_not_available">К сожалению, у приложения больше нет доступа к общедоступному хранилищу Android.\nВы можете найти файл записи на вашем смартфоне по такому адресу:\n%s</string>
 	<string name="warning">Внимание!</string>
-    <string name="move_record_to_trash">Переместить в корзину %s?</string>
     <string name="delete_record">Удалить запись %s?</string>
 	<string name="delete_record_forever">Удалить запись %s навсегда?</string>
 	<plurals name="delete_selected_records">
@@ -161,8 +155,6 @@
 	<string name="downloading_cancel">Копирование отменено</string>
 	<string name="share">Поделиться</string>
 	<string name="ask_to_rename">Показывать диалог переименования после завершения записи</string>
-	<string name="record_moved_into_trash">Запись перемещена в корзину</string>
-	<string name="selected_records_moved_into_trash">Выбранные записи перемещены в корзину</string>
 	<string name="all_records_deleted_successfully">Все записи удалены успешно</string>
 	<string name="record_deleted_successfully">Запись удалена успешно</string>
 	<string name="record_restored_successfully">Запись восстановлена успешно</string>
@@ -201,14 +193,11 @@
 	<string name="private_dir_warning">Записи будут сохраняться в приватной директории приложения, невидимой для других приложений.</string>
 	<string name="public_dir_warning">Записи будут сохраняться в обычной директории устройства, видимой другим приложениям.</string>
 	<string name="lost_records">Потерянные записи</string>
-	<string name="trash">Корзина</string>
-	<string name="trash_info">Записи в корзине будут окончательно удалены через 60 дней.</string>
 	<string name="file_browser">Файловый менеджер</string>
 	<string name="private_dir">Приватный каталог</string>
 	<string name="public_dir">Публичный каталог</string>
 	<string name="found_in_the_app">Есть в приложении</string>
 	<string name="not_found_in_the_app">Не найдено в приложении</string>
-	<string name="in_trash">В корзине</string>
 
     <string name="recording_settings">Настройки записи</string>
 

@@ -26,15 +26,11 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Recording \'%1$s\' permanently deleted</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">Recording \'%1$s\' moved to Trash</string>
 	<!-- Confirmation for sending to trash multiple records.
 		Param #1: How many items actually moved.
 	 	Param #2: Expected item count to be moved. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d of %2$d recordings moved to Trash</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">Failed to move recording to Trash</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">Failed to move recordings to Trash.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">Canceled recording moved to Trash</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -78,12 +74,10 @@
 	<string name="total_record_count">Total records count: %d</string>
 	<string name="available_space">Available space: %s</string>
     <string name="delete_all2">Delete all</string>
-    <string name="delete_all3">Empty trash</string>
 	<string name="records_were_removed">Some records files were not found in the records directory. Possibly they were removed or moved.</string>
 	<string name="title_file_is_not_available">No access to the record file!</string>
 	<string name="details_file_is_not_available">Unfortunately, the app no longer has access to the Android public storage.\nYou can find the record file on your smartphone at this location:\n%s</string>
 	<string name="warning">Warning!</string>
-    <string name="move_record_to_trash">Move to trash %s?</string>
     <string name="delete_record">Delete the record %s?</string>
     <string name="delete_record_forever">Delete record %s forever?</string>
 	<plurals name="delete_selected_records">
@@ -164,8 +158,6 @@
 	<string name="downloading_cancel">Copy canceled</string>
 	<string name="share">Share</string>
 	<string name="ask_to_rename">Show rename dialog after recording is completed</string>
-	<string name="record_moved_into_trash">The record moved to trash</string>
-	<string name="selected_records_moved_into_trash">Selected records moved to trash</string>
 	<string name="all_records_deleted_successfully">All records deleted successfully</string>
 	<string name="record_deleted_successfully">The record deleted successfully</string>
 	<string name="record_restored_successfully">The record restored successfully</string>
@@ -204,14 +196,11 @@
 	<string name="private_dir_warning">Records will be stored in the app\'s private directory which is not visible for other apps</string>
 	<string name="public_dir_warning">Records will be stored in a common directory on your device which is visible for other apps</string>
 	<string name="lost_records">Lost records</string>
-	<string name="trash">Trash</string>
-	<string name="trash_info">Recordings in the trash are permanently deleted after 60 days.</string>
 	<string name="file_browser">File browser</string>
 	<string name="private_dir">Private directory</string>
 	<string name="public_dir">Public directory</string>
 	<string name="found_in_the_app">Found in the app</string>
 	<string name="not_found_in_the_app">Not found in the app</string>
-	<string name="in_trash">In the trash</string>
 
     <string name="recording_settings">Recording settings</string>
 

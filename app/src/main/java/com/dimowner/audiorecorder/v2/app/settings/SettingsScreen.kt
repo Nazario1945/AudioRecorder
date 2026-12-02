@@ -155,7 +155,6 @@ internal fun SettingsScreen(
                     .verticalScroll(rememberScrollState())
             ) {
                 Spacer(modifier = Modifier.size(8.dp))
-                SettingsItem(stringResource(R.string.trash), R.drawable.ic_delete) {
                     showDeletedRecordsScreen()
                 }
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {

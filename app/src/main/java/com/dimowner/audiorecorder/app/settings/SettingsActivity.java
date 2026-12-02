@@ -44,7 +44,7 @@ import com.dimowner.audiorecorder.ColorMap;
 import com.dimowner.audiorecorder.R;
 import com.dimowner.audiorecorder.app.browser.FileBrowserActivity;
 import com.dimowner.audiorecorder.app.moverecords.MoveRecordsActivity;
-import com.dimowner.audiorecorder.app.trash.TrashActivity;
+
 import com.dimowner.audiorecorder.app.widget.SettingView;
 import com.dimowner.audiorecorder.util.AndroidUtils;
 import com.dimowner.audiorecorder.util.FileUtil;
@@ -378,7 +378,6 @@ public class SettingsActivity extends Activity implements SettingsContract.View,
 		} else if (id == R.id.migrate_public_storage_panel || id == R.id.btnView) {
 			startActivity(MoveRecordsActivity.Companion.getStartIntent(getApplicationContext(), true));
 		} else if (id == R.id.btnTrash) {
-			startActivity(TrashActivity.getStartIntent(getApplicationContext()));
 		} else if (id == R.id.txt_records_location) {
 			presenter.onRecordsLocationClick();
 		} else if (id == R.id.btn_file_browser) {

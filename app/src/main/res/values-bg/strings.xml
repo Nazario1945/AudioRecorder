@@ -24,10 +24,6 @@
 	</plurals>
 
 	<string name="msg_recording_permanently_deleted">Записът \'%1$s\' е изтрит завинаги</string>
-	<string name="msg_recording_moved_to_trash">Записът \'%1$s\' е преместен в кошчето</string>
-	<string name="msg_few_recordings_moved_to_trash">%1$d от %2$d записа са преместени в кошчето</string>
-	<string name="msg_move_to_trash_failed">Грешка при преместването на записа в кошчето</string>
-	<string name="msg_multiple_move_to_trash_failed">Грешка при преместването на записите в кошчето.</string>
 	<string name="msg_recording_canceled">Отмененият запис е преместен в кошчето</string>
 	<string name="msg_recording_restored">Записът \'%1$s\' е възстановен</string>
 
@@ -59,12 +55,10 @@
 	<string name="total_record_count">Общ брой записи: %d</string>
 	<string name="available_space">Свободно място: %s</string>
 	<string name="delete_all2">Изтрий всички</string>
-	<string name="delete_all3">Изпразни кошчето</string>
 	<string name="records_were_removed">Някои файлове с записи не бяха намерени в директорията. Вероятно са изтрити или преместени.</string>
 	<string name="title_file_is_not_available">Няма достъп до файла с записа!</string>
 	<string name="details_file_is_not_available">За съжаление приложението вече няма достъп до публичното хранилище на Android.\nМожете да намерите файла с записа на вашия смартфон на следното място:\n%s</string>
 	<string name="warning">Внимание!</string>
-	<string name="move_record_to_trash">Преместване в кошчето %s?</string>
 	<string name="delete_record">Изтриване на записа %s?</string>
 	<string name="delete_record_forever">Изтриване на записа %s завинаги?</string>
 	<plurals name="delete_selected_records">
@@ -145,8 +139,6 @@
 	<string name="downloading_cancel">Копирането е отменено</string>
 	<string name="share">Споделяне</string>
 	<string name="ask_to_rename">Показвай диалог за преименуване след завършване на записа</string>
-	<string name="record_moved_into_trash">Записът е преместен в кошчето</string>
-	<string name="selected_records_moved_into_trash">Избраните записи са преместени в кошчето</string>
 	<string name="all_records_deleted_successfully">Всички записи са изтрити успешно</string>
 	<string name="record_deleted_successfully">Записът е изтрит успешно</string>
 	<string name="record_restored_successfully">Записът е възстановен успешно</string>
@@ -185,14 +177,11 @@
 	<string name="private_dir_warning">Записите ще бъдат съхранени в частната директория на приложението, която не е видима за другите приложения</string>
 	<string name="public_dir_warning">Записите ще бъдат съхранени в общата директория на устройството, която е видима за другите приложения</string>
 	<string name="lost_records">Изгубени записи</string>
-	<string name="trash">Кошче</string>
-	<string name="trash_info">Записите в кошчето ще бъдат изтрити за постоянно след 60 дни.</string>
 	<string name="file_browser">Файлов браузър</string>
 	<string name="private_dir">Частна директория</string>
 	<string name="public_dir">Публична директория</string>
 	<string name="found_in_the_app">Намерен в приложението</string>
 	<string name="not_found_in_the_app">Не е намерен в приложението</string>
-	<string name="in_trash">В кошчето</string>
 
 	<string name="recording_settings">Настройки за записа</string>
 

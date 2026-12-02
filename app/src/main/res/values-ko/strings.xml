@@ -25,15 +25,11 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">녹음 \'%1$s\'이(가) 영구 삭제되었습니다</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">녹음 \'%1$s\'이(가) 휴지통으로 이동되었습니다</string>
 	<!-- Confirmation for sending to trash multiple records.
 		Param #1: How many items actually moved.
 	 	Param #2: Expected item count to be moved. -->
-	<string name="msg_few_recordings_moved_to_trash">%2$d개 중 %1$d개의 녹음이 휴지통으로 이동되었습니다</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">녹음을 휴지통으로 이동하지 못했습니다</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">녹음들을 휴지통으로 이동하지 못했습니다.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">취소된 녹음이 휴지통으로 이동되었습니다</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -76,12 +72,10 @@
 	<string name="total_record_count">총 녹음 수: %d</string>
 	<string name="available_space">사용 가능한 공간: %s</string>
     <string name="delete_all2">모두 삭제</string>
-	<string name="delete_all3">휴지통 비우기</string>
 	<string name="records_were_removed">녹음 디렉토리에서 일부 파일을 찾을 수 없습니다. 삭제되거나 이동되었을 수 있습니다.</string>
 	<string name="title_file_is_not_available">녹음 파일에 접근할 수 없습니다!</string>
 	<string name="details_file_is_not_available">죄송합니다. 앱이 더 이상 Android 공개 저장소에 접근할 수 없습니다.\n스마트폰의 다음 위치에서 녹음 파일을 찾을 수 있습니다:\n%s</string>
 	<string name="warning">경고!</string>
-    <string name="move_record_to_trash">%s을(를) 휴지통으로 이동하시겠습니까?</string>
     <string name="delete_record">녹음 %s을(를) 삭제하시겠습니까?</string>
     <string name="delete_record_forever">녹음 %s을(를) 영구 삭제하시겠습니까?</string>
 	<plurals name="delete_selected_records">
@@ -155,8 +149,6 @@
 	<string name="downloading_cancel">복사가 취소되었습니다</string>
 	<string name="share">공유</string>
 	<string name="ask_to_rename">녹음 완료 후 이름 변경 대화상자 표시</string>
-	<string name="record_moved_into_trash">녹음이 휴지통으로 이동되었습니다</string>
-	<string name="selected_records_moved_into_trash">선택한 녹음이 휴지통으로 이동되었습니다</string>
 	<string name="all_records_deleted_successfully">모든 녹음이 성공적으로 삭제되었습니다</string>
 	<string name="record_deleted_successfully">녹음이 성공적으로 삭제되었습니다</string>
 	<string name="record_restored_successfully">녹음이 성공적으로 복원되었습니다</string>
@@ -195,14 +187,11 @@
 	<string name="private_dir_warning">녹음은 다른 앱에서 볼 수 없는 앱의 개인 디렉토리에 저장됩니다</string>
 	<string name="public_dir_warning">녹음은 다른 앱에서도 볼 수 있는 장치의 공유 디렉토리에 저장됩니다</string>
 	<string name="lost_records">분실된 녹음</string>
-	<string name="trash">휴지통</string>
-	<string name="trash_info">휴지통의 녹음은 60일 후에 영구 삭제됩니다.</string>
 	<string name="file_browser">파일 브라우저</string>
 	<string name="private_dir">개인 디렉토리</string>
 	<string name="public_dir">공개 디렉토리</string>
 	<string name="found_in_the_app">앱에서 찾음</string>
 	<string name="not_found_in_the_app">앱에서 찾을 수 없음</string>
-	<string name="in_trash">휴지통에 있음</string>
 
     <string name="recording_settings">녹음 설정</string>
 

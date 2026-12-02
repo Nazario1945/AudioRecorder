@@ -25,13 +25,9 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">La gravació \'%1$s\' s\'ha eliminat permanentment</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">La gravació \'%1$s\' s\'ha mogut a la paperera</string>
 	<!-- Confirmation for sending to trash multiple records. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d de %2$d gravacions mogudes a la paperera</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">No s\'ha pogut moure la gravació a la paperera</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">No s\'han pogut moure les gravacions a la paperera.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">La gravació cancel·lada s\'ha mogut a la paperera</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -74,12 +70,10 @@
 	<string name="total_record_count">Nombre total de gravacions: %d</string>
 	<string name="available_space">Espai disponible: %s</string>
     <string name="delete_all2">Esborra-ho tot</string>
-    <string name="delete_all3">Buidar la paperera</string>
 	<string name="records_were_removed">No s\'han trobat alguns fitxers de gravació al directori de gravacions. Possiblement van ser eliminats o moguts.</string>
 	<string name="title_file_is_not_available">No es pot accedir al fitxer de la gravació.</string>
 	<string name="details_file_is_not_available">Malauradament, l\'aplicació ja no té accés a l\'emmagatzematge públic d\'Android.\nPodeu trobar el fitxer de gravació en aquesta ubicació del telèfon:\n%s</string>
 	<string name="warning">Avís.</string>
-    <string name="move_record_to_trash">Voleu moure %s a la paperera?</string>
     <string name="delete_record">Voleu esborrar la gravació %s?</string>
 	<string name="delete_record_forever">Voleu esborrar la gravació %s per sempre?</string>
 	<plurals name="delete_selected_records">
@@ -160,8 +154,6 @@
 	<string name="downloading_cancel">S\'ha cancel·lat la còpia</string>
 	<string name="share">Comparteix</string>
 	<string name="ask_to_rename">Mostra el diàleg de canvi de nom després d\'acabar de gravar</string>
-	<string name="record_moved_into_trash">La gravació s\'ha mogut a la paperera</string>
-	<string name="selected_records_moved_into_trash">Les gravacions seleccionades s\'han mogut a la paperera</string>
 	<string name="all_records_deleted_successfully">Totes les gravacions s\'han suprimit correctament</string>
 	<string name="record_deleted_successfully">La gravació s\'ha suprimit correctament</string>
 	<string name="record_restored_successfully">La gravació s\'ha restaurat correctament</string>
@@ -200,14 +192,11 @@
 	<string name="private_dir_warning">Les gravacions s\'emmagatzemaran al directori privat de l\'aplicació, que no és visible per a altres aplicacions</string>
 	<string name="public_dir_warning">Les gravacions s\'emmagatzemaran en una carpeta comuna del dispositiu, visible per a altres aplicacions</string>
 	<string name="lost_records">Gravacions perdudes</string>
-	<string name="trash">Paperera</string>
-	<string name="trash_info">Les gravacions a la paperera s\'eliminaran permanentment al cap de 60 dies.</string>
 	<string name="file_browser">Explorador de fitxers</string>
 	<string name="private_dir">Directori privat</string>
 	<string name="public_dir">Directori públic</string>
 	<string name="found_in_the_app">S\'ha trobat a l\'aplicació</string>
 	<string name="not_found_in_the_app">No s\'ha trobat a l\'aplicació</string>
-	<string name="in_trash">A la paperera</string>
     <string name="recording_settings">Configuració de gravació</string>
 
     <string name="today">Avui</string>

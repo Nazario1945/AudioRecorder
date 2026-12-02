@@ -36,17 +36,12 @@
 	<string name="total_record_count">Загальна кількість записів: %d</string>
 	<string name="available_space">Доступне місце: %s</string>
     <string name="delete_all2">Видалити все</string>
-    <string name="delete_all3">Очистити кошик</string>
 	<string name="records_were_removed">Деякі записи не були знайдені в папці з записами. Можливо вони були видалені або переміщені.</string>
 	<string name="title_file_is_not_available">Немає доступу до файлу запису!</string>
 	<string name="details_file_is_not_available">На жаль, додаток більше не має доступу до загальнодоступного сховища Android.\nВи можете знайти файл запису на вашому смартфоні за такою адресою:\n%s</string>
 	<string name="warning">Увага!</string>
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Запис \'%1$s\' остаточно видалено</string>
-	<string name="msg_recording_moved_to_trash">Запис \'%1$s\' переміщено до кошика</string>
-	<string name="msg_few_recordings_moved_to_trash">%1$d з %2$d записів переміщено до кошика</string>
-	<string name="msg_move_to_trash_failed">Не вдалося перемістити запис до кошика</string>
-	<string name="msg_multiple_move_to_trash_failed">Не вдалося перемістити записи до кошика.</string>
 	<string name="msg_recording_canceled">Скасований запис переміщено до кошика</string>
 	<string name="msg_recording_restored">Запис \'%1$s\' відновлено</string>
 	<string name="msg_record_renamed">Запис перейменовано на \'%1$s\'</string>
@@ -66,8 +61,6 @@
 	<string name="duration_picker_hint">Введіть години та хвилини</string>
 	<string name="error_duration_at_least_one_minute">Тривалість повинна бути не менше 1 хвилини</string>
 	<string name="warning_duration_limit_recommended">Записи довші за 2 години не рекомендуються, оскільки при виникненні помилки всі дані запису можуть бути втрачені</string>
-
-    <string name="move_record_to_trash">Перемістити в кошик %s?</string>
 	<string name="delete_record">Видалити запис %s?</string>
 	<string name="delete_record_forever">Видалити запис %s назавжди?</string>
 	<plurals name="delete_selected_records">
@@ -162,8 +155,6 @@
 	<string name="downloading_cancel">Копіювання відмінено</string>
 	<string name="share">Поділитися</string>
 	<string name="ask_to_rename">Показувати діалог перейменування після завершення звукозапису</string>
-	<string name="record_moved_into_trash">Запис переміщено в кошик</string>
-	<string name="selected_records_moved_into_trash">Вибрані записи переміщені в кошик</string>
 	<string name="all_records_deleted_successfully">Всі записи видалені успішно</string>
 	<string name="record_deleted_successfully">Запис видалено успішно</string>
 	<string name="record_restored_successfully">Запис відновлено успішно</string>
@@ -202,14 +193,11 @@
 	<string name="private_dir_warning">Записи будуть зберігатись в приватній директорії додатка, невидимій для інших додатків.</string>
 	<string name="public_dir_warning">Записи будуть зберігатись в звичайній директорії пристрою, видимій іншим додаткам.</string>
 	<string name="lost_records">Втрачені записи</string>
-	<string name="trash">Кошик</string>
-	<string name="trash_info">Записи в кошику будуть остаточно видалені через 60 днів.</string>
 	<string name="file_browser">Файловий менеджер</string>
 	<string name="private_dir">Приватний каталог</string>
 	<string name="public_dir">Публічний каталог</string>
 	<string name="found_in_the_app">Є в додатку</string>
 	<string name="not_found_in_the_app">Не знайдено в додатку</string>
-	<string name="in_trash">В кошику</string>
 
     <string name="recording_settings">Налаштування запису</string>
 

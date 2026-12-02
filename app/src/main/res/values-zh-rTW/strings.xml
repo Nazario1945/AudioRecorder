@@ -26,13 +26,9 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">錄音「%1$s」已永久刪除</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">錄音「%1$s」已移至垃圾桶</string>
 	<!-- Confirmation for sending to trash multiple records. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d / %2$d 則錄音已移至垃圾桶</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">移至垃圾桶失敗</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">移動錄音至垃圾桶失敗</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">已取消的錄音已移至垃圾桶</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -75,14 +71,12 @@
 	<string name="total_record_count">數量總計：%d</string>
 	<string name="available_space">可用空間：%s</string>
     <string name="delete_all2">全部刪除</string>
-	<string name="delete_all3">清空垃圾桶</string>
 	<string name="records_were_removed">找不到資料夾內的部分錄音，可能已被移動或刪除。</string>
 	<string name="title_file_is_not_available">無法存取錄音檔案</string>
 	<string name="details_file_is_not_available">很抱歉，應用程式無法繼續存取共用儲存空間。
 		\n您可在裝置中的下列位置找到錄音檔案：
 		\n%s</string>
 	<string name="warning">警告</string>
-    <string name="move_record_to_trash">將「%s」移至垃圾桶？</string>
     <string name="delete_record">刪除錄音「%s」？</string>
 	<string name="delete_record_forever">永久刪除錄音？\n「%s」</string>
 	<plurals name="delete_selected_records">
@@ -163,8 +157,6 @@
 	<string name="downloading_cancel">複製已取消</string>
 	<string name="share">分享</string>
 	<string name="ask_to_rename">錄製完成後顯示命名視窗</string>
-	<string name="record_moved_into_trash">已將錄音移至垃圾桶</string>
-	<string name="selected_records_moved_into_trash">已將選取的錄音移至垃圾桶</string>
 	<string name="all_records_deleted_successfully">已刪除所有錄音</string>
 	<string name="record_deleted_successfully">已刪除錄音</string>
 	<string name="record_restored_successfully">已還原錄音</string>
@@ -204,14 +196,11 @@
 	<string name="private_dir_warning">錄音將會儲存至專用資料夾，且無法在其他應用程式中顯示。</string>
 	<string name="public_dir_warning">錄音將會儲存至共用資料夾，且可在其他應用程式中顯示。</string>
 	<string name="lost_records">錄音遺失</string>
-	<string name="trash">垃圾桶</string>
-	<string name="trash_info">垃圾桶中的錄音將在 60 天後永久刪除。</string>
 	<string name="file_browser">檔案瀏覽</string>
 	<string name="private_dir">專用資料夾</string>
 	<string name="public_dir">共用資料夾</string>
 	<string name="found_in_the_app">已在錄音機內</string>
 	<string name="not_found_in_the_app">不在錄音機內</string>
-	<string name="in_trash">位於垃圾桶</string>
 
     <string name="recording_settings">錄製設定</string>
 

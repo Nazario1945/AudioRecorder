@@ -27,13 +27,9 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Grabación \'%1$s\' eliminada permanentemente</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">Grabación \'%1$s\' movida a la Papelera</string>
 	<!-- Confirmation for sending to trash multiple records. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d de %2$d grabaciones movidas a la Papelera</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">Error al mover la grabación a la Papelera</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">Error al mover las grabaciones a la Papelera.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">Grabación cancelada y movida a la Papelera</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -76,12 +72,10 @@
 	<string name="total_record_count">Total de grabaciones: %d</string>
 	<string name="available_space">Espacio disponible: %s</string>
     <string name="delete_all2">Eliminar todo</string>
-    <string name="delete_all3">Vaciar papelera</string>
 	<string name="records_were_removed">Algunos archivos de grabación no se encontraron en el directorio de grabaciones. Posiblemente fueron eliminados o movidos.</string>
 	<string name="title_file_is_not_available">¡Sin acceso al archivo de grabación!</string>
 	<string name="details_file_is_not_available">Lamentablemente la app ya no tiene acceso al almacenamiento público de Android.\nPuede encontrar el archivo de grabación en su smartphone en esta ubicación:\n%s</string>
 	<string name="warning">¡Advertencia!</string>
-    <string name="move_record_to_trash">¿Mover %s a la Papelera?</string>
     <string name="delete_record">¿Eliminar la grabación %s?</string>
     <string name="delete_record_forever">¿Eliminar la grabación %s permanentemente?</string>
 	<plurals name="delete_selected_records">
@@ -162,8 +156,6 @@
 	<string name="downloading_cancel">Copia cancelada</string>
 	<string name="share">Compartir</string>
 	<string name="ask_to_rename">Mostrar diálogo de renombrar al completar la grabación</string>
-	<string name="record_moved_into_trash">Grabación movida a la Papelera</string>
-	<string name="selected_records_moved_into_trash">Grabaciones seleccionadas movidas a la Papelera</string>
 	<string name="all_records_deleted_successfully">Todas las grabaciones han sido exitosamente eliminadas</string>
 	<string name="record_deleted_successfully">La grabación se eliminó exitosamente</string>
 	<string name="record_restored_successfully">La grabación se restauró exitosamente</string>
@@ -202,14 +194,11 @@
 	<string name="private_dir_warning">Las grabaciones se guardarán en el directorio privado de la app que no es visible para otras apps</string>
 	<string name="public_dir_warning">Las grabaciones se guardarán en un directorio común de tu dispositivo que es visible para otras apps</string>
 	<string name="lost_records">Grabaciones perdidas</string>
-	<string name="trash">Papelera</string>
-	<string name="trash_info">Las grabaciones en la papelera se eliminarán permanentemente tras 60 días.</string>
 	<string name="file_browser">Gestor de archivos</string>
 	<string name="private_dir">Directorio privado</string>
 	<string name="public_dir">Directorio público</string>
 	<string name="found_in_the_app">Encontrado en la app</string>
 	<string name="not_found_in_the_app">No encontrado en la app</string>
-	<string name="in_trash">En la Papelera</string>
 
     <string name="recording_settings">Configuración de grabaciones</string>
 

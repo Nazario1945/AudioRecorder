@@ -22,10 +22,6 @@
     </plurals>
 
     <string name="msg_recording_permanently_deleted">录音 \'%1$s\' 已永久删除</string>
-    <string name="msg_recording_moved_to_trash">录音 \'%1$s\' 已移到回收站</string>
-    <string name="msg_few_recordings_moved_to_trash">%1$d 个（共 %2$d 个）录音已移到回收站</string>
-    <string name="msg_move_to_trash_failed">移动录音到回收站失败</string>
-    <string name="msg_multiple_move_to_trash_failed">移动录音到回收站失败。</string>
     <string name="msg_recording_canceled">已取消的录音已移到回收站</string>
     <string name="msg_recording_restored">录音 \'%1$s\' 已恢复</string>
     <string name="msg_record_renamed">录音已重命名为 \'%1$s\'</string>
@@ -55,12 +51,10 @@
     <string name="total_record_count">总录音数量：%d</string>
     <string name="available_space">可用空间：%s</string>
     <string name="delete_all2">删除所有</string>
-    <string name="delete_all3">清空回收站</string>
     <string name="records_were_removed">在录音目录中找不到某些录音文件。可能已被移走或删除。</string>
     <string name="title_file_is_not_available">无法访问录音文件！</string>
     <string name="details_file_is_not_available">很遗憾，应用程序不再能够访问 Android 公共存储。\n您可以在以下位置找到录音文件：\n%s</string>
     <string name="warning">警告！</string>
-    <string name="move_record_to_trash">将录音 %s 移到回收站?</string>
     <string name="delete_record">删除录音 %s?</string>
     <string name="delete_record_forever">永久删除录音 %s?</string>
     <plurals name="delete_selected_records">
@@ -134,8 +128,6 @@
     <string name="downloading_cancel">复制已取消</string>
     <string name="share">分享</string>
     <string name="ask_to_rename">录制完成后显示重命名对话框</string>
-    <string name="record_moved_into_trash">录音已移到回收站</string>
-    <string name="selected_records_moved_into_trash">所选录音已移到回收站</string>
     <string name="all_records_deleted_successfully">所有录音已成功删除</string>
     <string name="record_deleted_successfully">录音已成功删除</string>
     <string name="record_restored_successfully">录音已成功恢复</string>
@@ -174,14 +166,11 @@
     <string name="private_dir_warning">录音将存储在应用的私有目录中，其他应用无法访问</string>
     <string name="public_dir_warning">录音将存储在设备的公共目录中，其他应用可以访问</string>
     <string name="lost_records">丢失的录音</string>
-    <string name="trash">回收站</string>
-    <string name="trash_info">回收站中的录音将在 60 天后永久删除。</string>
     <string name="file_browser">文件浏览器</string>
     <string name="private_dir">私有目录</string>
     <string name="public_dir">公共目录</string>
     <string name="found_in_the_app">在应用中找到</string>
     <string name="not_found_in_the_app">未在应用中找到</string>
-    <string name="in_trash">在回收站中</string>
 
     <string name="recording_settings">录制设置</string>
 

@@ -26,15 +26,11 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">Aufnahme \'%1$s\' dauerhaft gelöscht</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">Aufnahme \'%1$s\' in den Papierkorb verschoben</string>
 	<!-- Confirmation for sending to trash multiple records.
 		Param #1: How many items actually moved.
 	 	Param #2: Expected item count to be moved. -->
-	<string name="msg_few_recordings_moved_to_trash">%1$d von %2$d Aufnahmen in den Papierkorb verschoben</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">Aufnahme konnte nicht in den Papierkorb verschoben werden</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">Aufnahmen konnten nicht in den Papierkorb verschoben werden.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">Abgebrochene Aufnahme in den Papierkorb verschoben</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -77,12 +73,10 @@
 	<string name="total_record_count">Gesamtanzahl der Aufnahmen: %d</string>
 	<string name="available_space">Verfügbarer Speicher: %s</string>
     <string name="delete_all2">Alle löschen</string>
-    <string name="delete_all3">Papierkorb leeren</string>
 	<string name="records_were_removed">Einige Aufnahmedateien wurden im Aufnahmeverzeichnis nicht gefunden. Möglicherweise wurden sie entfernt oder verschoben.</string>
 	<string name="title_file_is_not_available">Kein Zugriff auf die Aufnahmedatei!</string>
 	<string name="details_file_is_not_available">Die App hat leider keinen Zugriff mehr auf den öffentlichen Android-Speicher.\nDie Aufnahmedatei befindet sich auf Ihrem Smartphone unter:\n%s</string>
 	<string name="warning">Warnung!</string>
-    <string name="move_record_to_trash">%s in den Papierkorb verschieben?</string>
     <string name="delete_record">Aufnahme %s löschen?</string>
     <string name="delete_record_forever">Aufnahme %s dauerhaft löschen?</string>
 	<plurals name="delete_selected_records">
@@ -163,8 +157,6 @@
 	<string name="downloading_cancel">Kopieren abgebrochen</string>
 	<string name="share">Teilen</string>
 	<string name="ask_to_rename">Umbenennungsdialog nach Abschluss der Aufnahme anzeigen</string>
-	<string name="record_moved_into_trash">Aufnahme in den Papierkorb verschoben</string>
-	<string name="selected_records_moved_into_trash">Ausgewählte Aufnahmen in den Papierkorb verschoben</string>
 	<string name="all_records_deleted_successfully">Alle Aufnahmen erfolgreich gelöscht</string>
 	<string name="record_deleted_successfully">Aufnahme erfolgreich gelöscht</string>
 	<string name="record_restored_successfully">Aufnahme erfolgreich wiederhergestellt</string>
@@ -203,14 +195,11 @@
 	<string name="private_dir_warning">Aufnahmen werden im privaten Verzeichnis der App gespeichert, das für andere Apps nicht sichtbar ist</string>
 	<string name="public_dir_warning">Aufnahmen werden in einem gemeinsamen Verzeichnis auf Ihrem Gerät gespeichert, das für andere Apps sichtbar ist</string>
 	<string name="lost_records">Verlorene Aufnahmen</string>
-	<string name="trash">Papierkorb</string>
-	<string name="trash_info">Aufnahmen im Papierkorb werden nach 60 Tagen dauerhaft gelöscht.</string>
 	<string name="file_browser">Datei-Browser</string>
 	<string name="private_dir">Privates Verzeichnis</string>
 	<string name="public_dir">Öffentliches Verzeichnis</string>
 	<string name="found_in_the_app">In der App gefunden</string>
 	<string name="not_found_in_the_app">In der App nicht gefunden</string>
-	<string name="in_trash">Im Papierkorb</string>
 
     <string name="recording_settings">Aufnahmeeinstellungen</string>
 

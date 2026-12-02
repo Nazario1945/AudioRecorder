@@ -27,15 +27,11 @@
     <!-- Confirmation for successful deletion. -->
     <string name="msg_recording_permanently_deleted">Gravação \'%1$s\' eliminada definitivamente</string>
     <!-- Confirmation for sending to trash (if no UNDO is provided) -->
-    <string name="msg_recording_moved_to_trash">Gravação \'%1$s\' movida para a Reciclagem</string>
     <!-- Confirmation for sending to trash multiple records.
         Param #1: How many items actually moved.
         Param #2: Expected item count to be moved. -->
-    <string name="msg_few_recordings_moved_to_trash">%1$d de %2$d gravações movidas para a Reciclagem</string>
     <!-- Error message when moving a recording to Trash fails -->
-    <string name="msg_move_to_trash_failed">Falha ao mover a gravação para a Reciclagem</string>
     <!-- Error message when moving a multiple recordings to Trash fails -->
-    <string name="msg_multiple_move_to_trash_failed">Falha ao mover gravações para a Reciclagem.</string>
     <!-- Confirmation for canceling a recording session (progress discarded) -->
     <string name="msg_recording_canceled">Gravação cancelada movida para a Reciclagem</string>
     <!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -78,12 +74,10 @@
     <string name="total_record_count">Total de gravações: %d</string>
     <string name="available_space">Espaço disponível: %s</string>
     <string name="delete_all2">Eliminar tudo</string>
-    <string name="delete_all3">Esvaziar reciclagem</string>
     <string name="records_were_removed">Alguns ficheiros de gravação não foram encontrados na pasta de gravações. Possivelmente foram eliminados ou movidos.</string>
     <string name="title_file_is_not_available">Sem acesso ao ficheiro de gravação!</string>
     <string name="details_file_is_not_available">Infelizmente, a aplicação já não tem acesso ao armazenamento público do Android.\nPode encontrar o ficheiro de gravação no seu dispositivo neste local:\n%s</string>
     <string name="warning">Aviso!</string>
-    <string name="move_record_to_trash">Mover %s para a Reciclagem?</string>
     <string name="delete_record">Eliminar a gravação %s?</string>
     <string name="delete_record_forever">Eliminar definitivamente a gravação %s?</string>
     <plurals name="delete_selected_records">
@@ -164,8 +158,6 @@
     <string name="downloading_cancel">Cópia cancelada</string>
     <string name="share">Partilhar</string>
     <string name="ask_to_rename">Mostrar diálogo de renomeação após a conclusão da gravação</string>
-    <string name="record_moved_into_trash">A gravação foi movida para a Reciclagem</string>
-    <string name="selected_records_moved_into_trash">As gravações selecionadas foram movidas para a Reciclagem</string>
     <string name="all_records_deleted_successfully">Todas as gravações foram eliminadas com sucesso</string>
     <string name="record_deleted_successfully">A gravação foi eliminada com sucesso</string>
     <string name="record_restored_successfully">A gravação foi restaurada com sucesso</string>
@@ -204,14 +196,11 @@
     <string name="private_dir_warning">As gravações serão guardadas na pasta privada da aplicação, que não é visível para outras aplicações</string>
     <string name="public_dir_warning">As gravações serão guardadas numa pasta comum no seu dispositivo, visível para outras aplicações</string>
     <string name="lost_records">Gravações perdidas</string>
-    <string name="trash">Reciclagem</string>
-    <string name="trash_info">As gravações na reciclagem são eliminadas definitivamente após 60 dias.</string>
     <string name="file_browser">Gestor de ficheiros</string>
     <string name="private_dir">Pasta privada</string>
     <string name="public_dir">Pasta pública</string>
     <string name="found_in_the_app">Encontrado na aplicação</string>
     <string name="not_found_in_the_app">Não encontrado na aplicação</string>
-    <string name="in_trash">Na reciclagem</string>
 
     <string name="recording_settings">Definições de gravação</string>
 

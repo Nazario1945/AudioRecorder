@@ -34,13 +34,9 @@
 	<!-- Confirmation for successful deletion. -->
 	<string name="msg_recording_permanently_deleted">تم حذف التسجيل \'%1$s\' نهائيًا</string>
 	<!-- Confirmation for sending to trash (if no UNDO is provided) -->
-	<string name="msg_recording_moved_to_trash">تم نقل التسجيل \'%1$s\' إلى سلة المهملات</string>
 	<!-- Confirmation for sending to trash multiple records. -->
-	<string name="msg_few_recordings_moved_to_trash">تم نقل %1$d من %2$d من التسجيلات إلى سلة المهملات</string>
 	<!-- Error message when moving a recording to Trash fails -->
-	<string name="msg_move_to_trash_failed">فشل نقل التسجيل إلى سلة المهملات</string>
 	<!-- Error message when moving a multiple recordings to Trash fails -->
-	<string name="msg_multiple_move_to_trash_failed">فشل نقل التسجيلات إلى سلة المهملات.</string>
 	<!-- Confirmation for canceling a recording session (progress discarded) -->
 	<string name="msg_recording_canceled">تم نقل التسجيل الملغى إلى سلة المهملات</string>
 	<!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -84,12 +80,10 @@
 	<string name="total_record_count">إجمالي عدد التسجيلات: %d</string>
 	<string name="available_space">المساحة المتاحة: %s</string>
     <string name="delete_all2">حذف الكل</string>
-    <string name="delete_all3">إفراغ سلة المهملات</string>
 	<string name="records_were_removed">لم يتم العثور على بعض ملفات التسجيلات في مجلد التسجيلات. ربما تم حذفها أو نقلها.</string>
 	<string name="title_file_is_not_available">لا يمكن الوصول إلى ملف التسجيل!</string>
 	<string name="details_file_is_not_available">للأسف، لم يعد بإمكان التطبيق الوصول إلى وحدة التخزين العامة في أندرويد.\nيمكنك العثور على ملف التسجيل على هاتفك في هذا الموقع:\n%s</string>
 	<string name="warning">تحذير!</string>
-    <string name="move_record_to_trash">هل تريد نقل %s إلى سلة المهملات؟</string>
     <string name="delete_record">هل تريد حذف التسجيل %s؟</string>
     <string name="delete_record_forever">هل تريد حذف التسجيل %s نهائيًا؟</string>
 	<plurals name="delete_selected_records">
@@ -198,8 +192,6 @@
 	<string name="downloading_cancel">تم إلغاء النسخ</string>
 	<string name="share">مشاركة</string>
 	<string name="ask_to_rename">عرض مربع حوار إعادة التسمية بعد اكتمال التسجيل</string>
-	<string name="record_moved_into_trash">تم نقل التسجيل إلى سلة المهملات</string>
-	<string name="selected_records_moved_into_trash">تم نقل التسجيلات المحددة إلى سلة المهملات</string>
 	<string name="all_records_deleted_successfully">تم حذف جميع التسجيلات بنجاح</string>
 	<string name="record_deleted_successfully">تم حذف التسجيل بنجاح</string>
 	<string name="record_restored_successfully">تمت استعادة التسجيل بنجاح</string>
@@ -238,14 +230,11 @@
 	<string name="private_dir_warning">سيتم حفظ التسجيلات في المجلد الخاص بالتطبيق وهو غير مرئي للتطبيقات الأخرى</string>
 	<string name="public_dir_warning">سيتم حفظ التسجيلات في مجلد عام على جهازك وهو مرئي للتطبيقات الأخرى</string>
 	<string name="lost_records">التسجيلات المفقودة</string>
-	<string name="trash">سلة المهملات</string>
-	<string name="trash_info">تُحذف التسجيلات الموجودة في سلة المهملات نهائيًا بعد 60 يومًا.</string>
 	<string name="file_browser">متصفح الملفات</string>
 	<string name="private_dir">المجلد الخاص</string>
 	<string name="public_dir">المجلد العام</string>
 	<string name="found_in_the_app">موجود في التطبيق</string>
 	<string name="not_found_in_the_app">غير موجود في التطبيق</string>
-	<string name="in_trash">في سلة المهملات</string>
 
     <string name="recording_settings">إعدادات التسجيل</string>
 

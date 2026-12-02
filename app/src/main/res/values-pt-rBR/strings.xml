@@ -26,13 +26,9 @@
     <!-- Confirmation for successful deletion. -->
     <string name="msg_recording_permanently_deleted">Gravação \'%1$s\' excluída permanentemente</string>
     <!-- Confirmation for sending to trash (if no UNDO is provided) -->
-    <string name="msg_recording_moved_to_trash">Gravação \'%1$s\' movida para a Lixeira</string>
     <!-- Confirmation for sending to trash multiple records. -->
-    <string name="msg_few_recordings_moved_to_trash">%1$d de %2$d gravações movidas para a Lixeira</string>
     <!-- Error message when moving a recording to Trash fails -->
-    <string name="msg_move_to_trash_failed">Falha ao mover a gravação para a Lixeira</string>
     <!-- Error message when moving multiple recordings to Trash fails -->
-    <string name="msg_multiple_move_to_trash_failed">Falha ao mover as gravações para a Lixeira.</string>
     <!-- Confirmation for canceling a recording session -->
     <string name="msg_recording_canceled">Gravação cancelada movida para a Lixeira</string>
     <!-- Confirmation for successful restoration after UNDO is clicked -->
@@ -75,12 +71,10 @@
     <string name="total_record_count">Total de gravações: %d</string>
     <string name="available_space">Espaço disponível: %s</string>
     <string name="delete_all2">Excluir tudo</string>
-    <string name="delete_all3">Esvaziar lixeira</string>
     <string name="records_were_removed">Alguns arquivos de gravação não foram encontrados na pasta. Possivelmente foram removidos ou movidos.</string>
     <string name="title_file_is_not_available">Sem acesso ao arquivo de gravação!</string>
     <string name="details_file_is_not_available">Infelizmente, o app não tem mais acesso ao armazenamento público do Android.\nVocê pode encontrar o arquivo no seu smartphone neste local:\n%s</string>
     <string name="warning">Atenção!</string>
-    <string name="move_record_to_trash">Mover %s para a lixeira?</string>
     <string name="delete_record">Excluir a gravação %s?</string>
     <string name="delete_record_forever">Excluir %s permanentemente?</string>
     <plurals name="delete_selected_records">
@@ -161,8 +155,6 @@
     <string name="downloading_cancel">Cópia cancelada</string>
     <string name="share">Compartilhar</string>
     <string name="ask_to_rename">Exibir diálogo de renomear após concluir a gravação</string>
-    <string name="record_moved_into_trash">Gravação movida para a lixeira</string>
-    <string name="selected_records_moved_into_trash">Gravações selecionadas movidas para a lixeira</string>
     <string name="all_records_deleted_successfully">Todas as gravações foram excluídas com sucesso</string>
     <string name="record_deleted_successfully">Gravação excluída com sucesso</string>
     <string name="record_restored_successfully">Gravação restaurada com sucesso</string>
@@ -201,14 +193,11 @@
     <string name="private_dir_warning">As gravações serão armazenadas no diretório privado do app, não visível para outros apps</string>
     <string name="public_dir_warning">As gravações serão armazenadas em uma pasta comum do dispositivo, visível para outros apps</string>
     <string name="lost_records">Gravações perdidas</string>
-    <string name="trash">Lixeira</string>
-    <string name="trash_info">As gravações na lixeira são excluídas permanentemente após 60 dias.</string>
     <string name="file_browser">Explorador de arquivos</string>
     <string name="private_dir">Diretório privado</string>
     <string name="public_dir">Diretório público</string>
     <string name="found_in_the_app">Encontrado no app</string>
     <string name="not_found_in_the_app">Não encontrado no app</string>
-    <string name="in_trash">Na lixeira</string>
 
     <string name="recording_settings">Configurações de gravação</string>
 
