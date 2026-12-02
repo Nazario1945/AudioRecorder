@@ -17,6 +17,7 @@
 package com.dimowner.audiorecorder.data;
 
 import android.content.Context;
+import android.os.Environment;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -193,7 +194,15 @@ public class FileRepositoryImpl implements FileRepository {
 	}
 
 	public void updateRecordingDir(Context context, Prefs prefs) {
-		if (prefs.isStoreDirPublic()) {
+                String customDir = prefs.getRecordsDirPath();
+                if (customDir != null && !customDir.isEmpty() && Environment.isExternalStorageManager()) {
+                        File custom = new File(customDir);
+                        if (custom.exists() || custom.mkdirs()) {
+                                recordDirectory = custom;
+                                return;
+                        }
+                }
+                		if (prefs.isStoreDirPublic()) {
 			recordDirectory = FileUtil.getAppDir();
 			if (recordDirectory == null) {
 				//Try to init private dir

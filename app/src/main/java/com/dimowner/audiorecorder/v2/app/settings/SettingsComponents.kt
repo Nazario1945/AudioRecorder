@@ -929,3 +929,135 @@ private fun getTestChips(): List<ChipItem<SampleRate>> {
         ChipItem(id = 3, value = SampleRate.SR32000, name = "32000", false),
     )
 }
+@Composable
+internal fun RecordsDirSettingRow(
+    currentPath: String,
+    onAction: (SettingsScreenAction) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val showDialog = remember { mutableStateOf(false) }
+
+    RecordsDirSettingItem(
+        currentPath = currentPath,
+        onClick = { showDialog.value = true },
+        modifier = modifier,
+    )
+
+    if (showDialog.value) {
+        RecordsDirEditDialog(
+            currentPath = currentPath,
+            onDismiss = { showDialog.value = false },
+            onConfirm = { newPath ->
+                onAction(SettingsScreenAction.SetRecordsDirPath(newPath))
+                showDialog.value = false
+            }
+        )
+    }
+}
+
+@Composable
+fun RecordsDirSettingItem(
+    currentPath: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier
+            .wrapContentHeight()
+            .fillMaxWidth()
+            .clickable { onClick() },
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(
+            modifier = Modifier
+                .padding(24.dp, 16.dp, 16.dp, 16.dp)
+                .wrapContentWidth()
+                .wrapContentHeight(),
+            painter = painterResource(id = R.drawable.ic_artist),
+            contentDescription = stringResource(id = R.string.records_author_name),
+        )
+        Column(
+            modifier = Modifier
+                .padding(0.dp, 12.dp)
+                .weight(1f)
+        ) {
+            Text(
+                text = stringResource(id = R.string.records_author_name),
+                fontFamily = FontFamily(
+                    Font(
+                        DeviceFontFamilyName("sans-serif"),
+                        weight = FontWeight.Bold
+                    )
+                ),
+            )
+            Text(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .wrapContentHeight(),
+                text = currentPath.ifEmpty { "/storage/emulated/0/AudioRecorder" },
+                fontSize = 16.sp,
+                fontFamily = FontFamily(
+                    Font(
+                        DeviceFontFamilyName("sans-serif"),
+                        weight = FontWeight.Light
+                    )
+                ),
+            )
+        }
+    }
+}
+
+@Composable
+fun RecordsDirEditDialog(
+    currentPath: String,
+    onDismiss: () -> Unit,
+    onConfirm: (String) -> Unit,
+) {
+    var text by remember { mutableStateOf(currentPath) }
+
+    Dialog(onDismissRequest = onDismiss) {
+        Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .wrapContentHeight(),
+            shape = MaterialTheme.shapes.large,
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(24.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = stringResource(id = R.string.records_author_name),
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Medium,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+                OutlinedTextField(
+                    value = text,
+                    onValueChange = { text = it },
+                    label = { Text(stringResource(id = R.string.records_author_name_hint)) },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth()
+                )
+                Spacer(modifier = Modifier.height(16.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.End,
+                ) {
+                    TextButton(onClick = onDismiss) {
+                        Text(stringResource(id = R.string.btn_cancel))
+                    }
+                    Spacer(modifier = Modifier.size(8.dp))
+                    Button(
+                        onClick = { onConfirm(text.trim()) },
+                    ) {
+                        Text(stringResource(id = R.string.btn_save))
+                    }
+                }
+            }
+        }
+    }
+}

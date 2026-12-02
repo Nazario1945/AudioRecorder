@@ -149,10 +149,17 @@ internal class SettingsViewModel @Inject constructor(
             appVersion = context.getString(R.string.version, AndroidUtils.getAppVersion(context)),
             maxRecordingDurationMinutes = prefs.maxRecordingDurationMills / 60000,
             recordAuthorName = prefs.recordAuthorName,
+            recordsDirPath = com.dimowner.audiorecorder.ARApplication.getInjector().providePrefs().getRecordsDirPath(),
             isLegacyAppUser = prefs.isLegacyAppUser,
             selectedAudioSource = prefs.settingAudioSource,
             audioSourceOptions = supportedAudioSources(),
         )
+    }
+
+    fun setRecordsDirPath(path: String) {
+        val trimmed = path.trim()
+        com.dimowner.audiorecorder.ARApplication.getInjector().providePrefs().setRecordsDirPath(trimmed)
+        _state.value = _state.value.copy(recordsDirPath = trimmed)
     }
 
     fun initSettings() {
@@ -445,6 +452,7 @@ internal class SettingsViewModel @Inject constructor(
             is SettingsScreenAction.SetMaxRecordingDuration -> setMaxRecordingDuration(action.durationMinutes)
             is SettingsScreenAction.SetAudioSource -> setAudioSource(action.audioSource)
             is SettingsScreenAction.SetRecordAuthorName -> setRecordAuthorName(action.name)
+            is SettingsScreenAction.SetRecordsDirPath -> setRecordsDirPath(action.path)
             SettingsScreenAction.ExecuteFirstRun -> executeFirstRun()
             is SettingsScreenAction.SetAppV2 -> handleUseAppV2(action.value)
             SettingsScreenAction.UnlockLegacyAppSwitch -> unlockLegacyAppSwitch()
@@ -513,6 +521,7 @@ internal sealed class SettingsScreenAction {
     data class SetMaxRecordingDuration(val durationMinutes: Int) : SettingsScreenAction()
     data class SetAudioSource(val audioSource: AudioSource) : SettingsScreenAction()
     data class SetRecordAuthorName(val name: String) : SettingsScreenAction()
+    data class SetRecordsDirPath(val path: String) : SettingsScreenAction()
     data object ExecuteFirstRun : SettingsScreenAction()
     data object UnlockLegacyAppSwitch : SettingsScreenAction()
 }

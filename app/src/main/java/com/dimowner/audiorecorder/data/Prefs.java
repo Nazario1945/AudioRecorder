@@ -100,5 +100,8 @@ public interface Prefs {
 	void setSettingChannelCount(int count);
 	int getSettingChannelCount();
 
-	void resetSettings();
+	    String getRecordsDirPath();
+    void setRecordsDirPath(String path);
+
+void resetSettings();
 }

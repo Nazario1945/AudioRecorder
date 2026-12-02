@@ -200,6 +200,10 @@ internal fun SettingsScreen(
                     currentAuthorName = uiState.recordAuthorName,
                     onAction = onAction,
                 )
+                RecordsDirSettingRow(
+                    currentPath = uiState.recordsDirPath,
+                    onAction = onAction,
+                )
                 ResetRecordingSettingsPanel(
                     sizePerMin = stringResource(id = R.string.size_per_min, uiState.sizePerMin),
                     recordingSettingsText = uiState.recordingSettingsText,
@@ -512,6 +516,7 @@ fun SettingsScreenPreview() {
         appVersion = "1.0.0",
         maxRecordingDurationMinutes = 120,
         recordAuthorName = "Author name",
+        recordsDirPath = "/storage/emulated/0/AudioRecorder",
         isLegacyAppUser = true,
     ), {})
 }

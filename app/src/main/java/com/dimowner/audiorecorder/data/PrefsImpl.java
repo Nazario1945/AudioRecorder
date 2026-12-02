@@ -45,6 +45,7 @@ public class PrefsImpl implements Prefs {
 	private static final String PREF_KEY_IS_MIGRATED_DB3 = "is_migrated_db3";
 	private static final String PREF_KEY_IS_STORE_DIR_PUBLIC = "is_store_dir_public";
 	private static final String PREF_KEY_IS_SHOW_DIRECTORY_SETTING = "is_show_directory_setting";
+    private static final String PREF_KEY_RECORDS_DIR_PATH = "records_dir_path";
 	private static final String PREF_KEY_IS_ASK_TO_RENAME_AFTER_STOP_RECORDING = "is_ask_rename_after_stop_recording";
 	private static final String PREF_KEY_THEME_COLORMAP_POSITION = "theme_color";
 	private static final String PREF_KEY_FORMAT = "pref_format";
@@ -461,7 +462,17 @@ public class PrefsImpl implements Prefs {
 	}
 
 	@Override
-	public void resetSettings() {
+	
+    public String getRecordsDirPath() {
+        return sharedPreferences.getString(PREF_KEY_RECORDS_DIR_PATH, "");
+    }
+
+    
+    public void setRecordsDirPath(String path) {
+        sharedPreferences.edit().putString(PREF_KEY_RECORDS_DIR_PATH, path == null ? "" : path).apply();
+    }
+
+    public void resetSettings() {
 		SharedPreferences.Editor editor = sharedPreferences.edit();
 //		editor.putString(PREF_KEY_SETTING_THEME_COLOR, AppConstants.DEFAULT_THEME_COLOR);
 //		editor.putString(PREF_KEY_SETTING_NAMING_FORMAT, AppConstants.DEFAULT_NAME_FORMAT);
