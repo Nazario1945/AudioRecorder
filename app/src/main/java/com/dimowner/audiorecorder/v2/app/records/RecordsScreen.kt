@@ -91,7 +91,6 @@ import timber.log.Timber
 internal fun RecordsScreen(
     onPopBackStack: () -> Unit,
     showRecordInfoScreen: (String) -> Unit,
-    showDeletedRecordsScreen: () -> Unit,
     showLostRecordsScreen: (List<Record>) -> Unit,
     uiState: RecordsScreenState,
     event: RecordsScreenEvent?,

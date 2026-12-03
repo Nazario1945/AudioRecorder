@@ -80,7 +80,6 @@ import androidx.compose.ui.platform.LocalResources
 @Composable
 internal fun SettingsScreen(
     onPopBackStack: () -> Unit,
-    showDeletedRecordsScreen: () -> Unit,
     showNameFormatConstructorScreen: () -> Unit,
     uiState: SettingsState,
     onAction: (SettingsScreenAction) -> Unit,
@@ -155,7 +154,6 @@ internal fun SettingsScreen(
                     .verticalScroll(rememberScrollState())
             ) {
                 Spacer(modifier = Modifier.size(8.dp))
-                    showDeletedRecordsScreen()
                 }
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                     SettingsItemCheckBox(
