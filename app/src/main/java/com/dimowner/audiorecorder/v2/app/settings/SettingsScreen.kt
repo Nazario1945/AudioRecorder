@@ -309,7 +309,6 @@ internal fun SettingsScreen(
             }
         }
     }
-}
 
 @Composable
 internal fun MaxDurationSettingRow(

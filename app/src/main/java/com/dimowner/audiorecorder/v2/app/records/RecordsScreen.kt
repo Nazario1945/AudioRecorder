@@ -108,11 +108,9 @@ internal fun RecordsScreen(
     val snackbarHostState = remember { SnackbarHostState() }
 
     val recordMovedToTrashMessage = if (event is RecordsScreenEvent.RecordMovedToRecycleSnack) {
-        stringResource(R.string.msg_recording_moved_to_trash, event.recordName)
     } else ""
     val undoLabel = stringResource(R.string.action_undo)
     val fewRecordsMovedMessage = if (event is RecordsScreenEvent.FewRecordsMovedToRecycleSnack) {
-        stringResource(R.string.msg_few_recordings_moved_to_trash, event.movedCount, event.expectedCount)
     } else ""
 
     ComposableLifecycle { _, event ->
@@ -460,7 +458,7 @@ internal fun RecordsScreen(
                     if (uiState.showMoveToRecycleDialog) {
                         uiState.operationSelectedRecord?.let { record ->
                             DeleteDialog(
-                                dialogText = stringResource(id = R.string.move_record_to_trash, record.name),
+                                dialogText = record.name,
                                 onAcceptClick = {
                                     onAction(RecordsScreenAction.MoveRecordToRecycle(record.recordId))
                                 }, onDismissClick = {

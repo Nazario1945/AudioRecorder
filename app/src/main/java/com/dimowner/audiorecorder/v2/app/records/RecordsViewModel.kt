@@ -676,7 +676,7 @@ internal class RecordsViewModel @Inject constructor(
                 val context: Context = getApplication<Application>().applicationContext
                 emitEvent(
                     RecordsScreenEvent.ShowErrorSnack(
-                        context.getString(R.string.msg_move_to_trash_failed)
+                        context.getString(R.string.error_unable_to_read_sound_file)
                     )
                 )
 
@@ -949,13 +949,13 @@ internal class RecordsViewModel @Inject constructor(
         if (state.value.selectedRecords.size > 1) {
             emitEvent(
                 RecordsScreenEvent.ShowErrorSnack(
-                    context.getString(R.string.msg_multiple_move_to_trash_failed)
+                    context.getString(R.string.error_unable_to_read_sound_file)
                 )
             )
         } else {
             emitEvent(
                 RecordsScreenEvent.ShowErrorSnack(
-                    context.getString(R.string.msg_move_to_trash_failed)
+                    context.getString(R.string.error_unable_to_read_sound_file)
                 )
             )
         }

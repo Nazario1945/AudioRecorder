@@ -1078,7 +1078,7 @@ class HomeViewModel @Inject constructor(
                 val context: Context = getApplication<Application>().applicationContext
                 emitEvent(
                     HomeScreenEvent.ShowErrorSnack(
-                        context.getString(R.string.msg_move_to_trash_failed)
+                        context.getString(R.string.error_unable_to_read_sound_file)
                     )
                 )
 

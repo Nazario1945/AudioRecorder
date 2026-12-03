@@ -22,8 +22,6 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.dimowner.audiorecorder.v2.app.deleted.DeletedRecordsScreen
-import com.dimowner.audiorecorder.v2.app.deleted.DeletedRecordsViewModel
 import com.dimowner.audiorecorder.v2.app.home.HomeScreen
 import com.dimowner.audiorecorder.v2.app.home.HomeViewModel
 import com.dimowner.audiorecorder.v2.app.isDescriptionFileWriteSupported
@@ -115,9 +113,7 @@ fun RecorderNavigationGraph(
                 },
                 showRecordInfoScreen = { json ->
                     navController.navigateFrom(entry, Routes.RECORD_INFO_SCREEN + "/${json}")
-                }, showDeletedRecordsScreen = {
-                    navController.navigateFrom(entry, Routes.DELETED_RECORDS_SCREEN)
-                }, showLostRecordsScreen = { lostRecords ->
+                }, , showLostRecordsScreen = { lostRecords ->
                     val idsString = lostRecords.joinToString(",") { it.id.toString() }
                     navController.navigateFrom(entry, "${Routes.LOST_RECORDS_SCREEN}/$idsString")
                 }, uiState = recordsViewModel.state.value,
@@ -129,19 +125,7 @@ fun RecorderNavigationGraph(
                 onHomeAction = { homeViewModel.onAction(it) }
             )
         }
-        composable(Routes.DELETED_RECORDS_SCREEN) { entry ->
-            val deletedViewModel: DeletedRecordsViewModel = hiltViewModel()
-            DeletedRecordsScreen(onPopBackStack = {
-                    navController.popBackStackFrom(entry)
-                },
-                showRecordInfoScreen = { json ->
-                    navController.navigateFrom(entry, Routes.RECORD_INFO_SCREEN + "/${json}")
-                }, uiState = deletedViewModel.state.value,
-                event = deletedViewModel.event,
-                onAction = { deletedViewModel.onAction(it) }
-            )
-        }
-        composable(
+                composable(
             "${Routes.LOST_RECORDS_SCREEN}/{${Routes.LOST_RECORD_IDS}}",
             arguments = listOf(
                 navArgument(Routes.LOST_RECORD_IDS) {
@@ -168,9 +152,7 @@ fun RecorderNavigationGraph(
             val settingsViewModel: SettingsViewModel = hiltViewModel()
             SettingsScreen(onPopBackStack = {
                     navController.popBackStackFrom(entry)
-                }, showDeletedRecordsScreen = {
-                    navController.navigateFrom(entry, Routes.DELETED_RECORDS_SCREEN)
-                }, showNameFormatConstructorScreen = {
+                }, , showNameFormatConstructorScreen = {
                     navController.navigateFrom(entry, Routes.NAME_FORMAT_CONSTRUCTOR_SCREEN)
                 }, uiState = settingsViewModel.state.value,
                 onAction = {

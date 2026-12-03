@@ -134,7 +134,6 @@ internal fun HomeScreen(
     val msgSystemAudioDenied = stringResource(R.string.msg_permission_system_audio_denied)
     val msgCanceled = stringResource(R.string.msg_recording_canceled)
     val actionUndo = stringResource(R.string.action_undo)
-    val msgRecordMovedToTrashFormat = stringResource(R.string.msg_recording_moved_to_trash)
 
     // Consent for capturing what other apps are playing. The dialog can only be raised from an
     // Activity, and from Android 14 the granted token is single-use, so this runs before every
@@ -534,7 +533,7 @@ internal fun HomeScreen(
             Column {
                 if (showDeleteDialog.value) {
                     DeleteDialog(
-                        dialogText = stringResource(id = R.string.move_record_to_trash, uiState.recordName),
+                        dialogText = uiState.recordName ?: "",
                         onAcceptClick = {
                             showDeleteDialog.value = false
                             onAction(HomeScreenAction.DeleteActiveRecord)
