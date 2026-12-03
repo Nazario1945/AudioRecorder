@@ -227,11 +227,7 @@ internal fun HomeScreen(
                     }
 
                     is HomeScreenEvent.RecordMovedToRecycleSnack -> {
-                        val message = if (event.recordName != null) {
-                            String.format(msgRecordMovedToTrashFormat, event.recordName)
-                        } else {
-                            msgCanceled
-                        }
+                        val message = msgCanceled
                         val result = snackbarHostState
                             .showSnackbar(
                                 message = message,

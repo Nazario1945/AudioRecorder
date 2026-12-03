@@ -933,12 +933,6 @@ fun DeleteDialog(
     )
 }
 
-@Preview(showBackground = true)
-@Composable
-fun DeleteDialogPreview() {
-    DeleteDialog(stringResource(id = R.string.move_record_to_trash,"Record-14"), {}, {})
-}
-
 @Composable
 fun SaveAsDialog(
     dialogText: String,

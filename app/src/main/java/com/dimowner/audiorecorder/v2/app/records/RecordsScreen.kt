@@ -107,11 +107,9 @@ internal fun RecordsScreen(
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
 
-    val recordMovedToTrashMessage = if (event is RecordsScreenEvent.RecordMovedToRecycleSnack) {
-    } else ""
+    val recordMovedToTrashMessage = ""
     val undoLabel = stringResource(R.string.action_undo)
-    val fewRecordsMovedMessage = if (event is RecordsScreenEvent.FewRecordsMovedToRecycleSnack) {
-    } else ""
+    val fewRecordsMovedMessage = ""
 
     ComposableLifecycle { _, event ->
         when (event) {

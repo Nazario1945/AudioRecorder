@@ -113,7 +113,7 @@ fun RecorderNavigationGraph(
                 },
                 showRecordInfoScreen = { json ->
                     navController.navigateFrom(entry, Routes.RECORD_INFO_SCREEN + "/${json}")
-                }, , showLostRecordsScreen = { lostRecords ->
+                }, showLostRecordsScreen = { lostRecords ->
                     val idsString = lostRecords.joinToString(",") { it.id.toString() }
                     navController.navigateFrom(entry, "${Routes.LOST_RECORDS_SCREEN}/$idsString")
                 }, uiState = recordsViewModel.state.value,
@@ -152,7 +152,7 @@ fun RecorderNavigationGraph(
             val settingsViewModel: SettingsViewModel = hiltViewModel()
             SettingsScreen(onPopBackStack = {
                     navController.popBackStackFrom(entry)
-                }, , showNameFormatConstructorScreen = {
+                }, showNameFormatConstructorScreen = {
                     navController.navigateFrom(entry, Routes.NAME_FORMAT_CONSTRUCTOR_SCREEN)
                 }, uiState = settingsViewModel.state.value,
                 onAction = {
